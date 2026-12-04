@@ -1,0 +1,352 @@
+[
+  {
+    "id": "short50-01",
+    "number": 1,
+    "question": "재화와 서비스를 생산하여 이윤을 추구하는 경제적 조직체는?",
+    "answer": "기업",
+    "week": 1
+  },
+  {
+    "id": "short50-02",
+    "number": 2,
+    "question": "회사가 법률상 독립된 권리와 의무의 주체가 되는 성격은?",
+    "answer": "법인성",
+    "week": 1
+  },
+  {
+    "id": "short50-03",
+    "number": 3,
+    "question": "상부상조를 통해 조합원의 경제와 생활 향상을 도모하는 조직은?",
+    "answer": "협동조합",
+    "week": 1
+  },
+  {
+    "id": "short50-04",
+    "number": 4,
+    "question": "새로운 조합의 실행을 통한 혁신을 강조한 학자는?",
+    "answer": "슘페터",
+    "week": 2
+  },
+  {
+    "id": "short50-05",
+    "number": 5,
+    "question": "불확실한 결과에도 불구하고 사업 기회에 도전하는 기업가적 성향은?",
+    "answer": "위험감수성",
+    "week": 2
+  },
+  {
+    "id": "short50-06",
+    "number": 6,
+    "question": "경쟁자보다 먼저 시장 기회를 발견하고 선제적으로 행동하는 성향은?",
+    "answer": "진취성",
+    "week": 2
+  },
+  {
+    "id": "short50-07",
+    "number": 7,
+    "question": "독립적으로 아이디어를 추진하고 의사결정을 내리는 성향은?",
+    "answer": "자율성",
+    "week": 2
+  },
+  {
+    "id": "short50-08",
+    "number": 8,
+    "question": "혁신성과 확장성을 추구하며 불확실한 환경에서 사업모델을 탐색하는 신생 기업은?",
+    "answer": "스타트업",
+    "week": 3
+  },
+  {
+    "id": "short50-09",
+    "number": 9,
+    "question": "매출이나 고객이 증가할 때 사업 규모를 효율적으로 확대할 수 있는 특성은?",
+    "answer": "확장성",
+    "week": 3
+  },
+  {
+    "id": "short50-10",
+    "number": 10,
+    "question": "기회, 팀, 자원의 균형을 강조하고 기회를 창업의 출발점으로 보는 모델은?",
+    "answer": "티몬스 모델",
+    "week": 4
+  },
+  {
+    "id": "short50-11",
+    "number": 11,
+    "question": "매출액에서 변동비를 차감한 금액은?",
+    "answer": "공헌이익",
+    "week": 4
+  },
+  {
+    "id": "short50-12",
+    "number": 12,
+    "question": "장기적으로 사업을 유지하면서 가치를 창출할 수 있는 아이템의 특성은?",
+    "answer": "지속가능성",
+    "week": 5
+  },
+  {
+    "id": "short50-13",
+    "number": 13,
+    "question": "창업아이템 후보를 현실적인 조건에 따라 걸러내는 단계는?",
+    "answer": "선별(Screening)",
+    "week": 5
+  },
+  {
+    "id": "short50-14",
+    "number": 14,
+    "question": "여러 후보를 평가 기준별로 점수화하여 비교하는 도구는?",
+    "answer": "결정 행렬(Decision Matrix)",
+    "week": 5
+  },
+  {
+    "id": "short50-15",
+    "number": 15,
+    "question": "James Young의 발상 과정에서 관련 정보를 수집하여 자기 것으로 만드는 단계는?",
+    "answer": "섭취",
+    "week": 6
+  },
+  {
+    "id": "short50-16",
+    "number": 16,
+    "question": "James Young의 발상 과정에서 수집한 자료를 검토하고 조합하는 단계는?",
+    "answer": "소화",
+    "week": 6
+  },
+  {
+    "id": "short50-17",
+    "number": 17,
+    "question": "James Young의 발상 과정에서 잠재의식 속에서 아이디어가 숙성되는 단계는?",
+    "answer": "부화",
+    "week": 6
+  },
+  {
+    "id": "short50-18",
+    "number": 18,
+    "question": "James Young의 발상 과정에서 새로운 아이디어가 떠오르는 단계는?",
+    "answer": "조명",
+    "week": 6
+  },
+  {
+    "id": "short50-19",
+    "number": 19,
+    "question": "기존 기업의 인력, 기술, 브랜드 및 영업망을 승계하여 사업을 시작하는 방식은?",
+    "answer": "인수 창업",
+    "week": 7
+  },
+  {
+    "id": "short50-20",
+    "number": 20,
+    "question": "본부의 브랜드와 운영 노하우를 이용하고 교육 및 홍보 지원을 받는 창업 방식은?",
+    "answer": "프랜차이즈 창업",
+    "week": 7
+  },
+  {
+    "id": "short50-21",
+    "number": 21,
+    "question": "기존 기업 내부의 자원을 활용하여 새로운 사업을 추진하는 형태는?",
+    "answer": "사내벤처",
+    "week": 7
+  },
+  {
+    "id": "short50-22",
+    "number": 22,
+    "question": "기업이 고객에게 어떤 가치를 제공하고 어떻게 수익을 창출하는지 설명하는 사업 구조는?",
+    "answer": "비즈니스 모델(BM)",
+    "week": 8
+  },
+  {
+    "id": "short50-23",
+    "number": 23,
+    "question": "비즈니스 모델 캔버스에서 고객의 문제 해결과 욕구 충족을 위해 제공하는 혜택은?",
+    "answer": "가치제안",
+    "week": 8
+  },
+  {
+    "id": "short50-24",
+    "number": 24,
+    "question": "비즈니스 모델 캔버스에서 고객에게 제품과 서비스를 전달하는 경로는?",
+    "answer": "채널(유통채널)",
+    "week": 8
+  },
+  {
+    "id": "short50-25",
+    "number": 25,
+    "question": "제품과 서비스를 생산하고 유통하면서 가치를 제공하는 일련의 활동은?",
+    "answer": "가치사슬",
+    "week": 8
+  },
+  {
+    "id": "short50-26",
+    "number": 26,
+    "question": "계획한 사업의 성공 가능성을 체계적으로 검토하는 과정은?",
+    "answer": "사업 타당성 분석",
+    "week": 9
+  },
+  {
+    "id": "short50-27",
+    "number": 27,
+    "question": "수요, 경쟁 상황, 고객 특성 등을 검토하여 판매 가능성을 평가하는 분석은?",
+    "answer": "시장성 분석",
+    "week": 9
+  },
+  {
+    "id": "short50-28",
+    "number": 28,
+    "question": "제품의 생산 가능성과 기술적 대안을 검토하는 분석은?",
+    "answer": "기술성 분석",
+    "week": 9
+  },
+  {
+    "id": "short50-29",
+    "number": 29,
+    "question": "사업의 목표, 실행 방법, 시장 분석, 재무계획 등을 문서로 정리한 것은?",
+    "answer": "사업계획서",
+    "week": 10
+  },
+  {
+    "id": "short50-30",
+    "number": 30,
+    "question": "총매출액과 총비용이 같아 이익도 손실도 발생하지 않는 지점은?",
+    "answer": "손익분기점(BEP)",
+    "week": 10
+  },
+  {
+    "id": "short50-31",
+    "number": 31,
+    "question": "개별 점포가 고객을 끌어들일 수 있는 지리적 범위는?",
+    "answer": "상권",
+    "week": 11
+  },
+  {
+    "id": "short50-32",
+    "number": 32,
+    "question": "점포가 소재하는 구체적인 위치적 조건은?",
+    "answer": "입지",
+    "week": 11
+  },
+  {
+    "id": "short50-33",
+    "number": 33,
+    "question": "전체 고객의 약 60~70%를 포괄하는 핵심 상권은?",
+    "answer": "1차 상권",
+    "week": 11
+  },
+  {
+    "id": "short50-34",
+    "number": 34,
+    "question": "고객 욕구 충족과 기업 이윤을 위해 제품, 가격, 촉진, 유통을 계획하고 실행하는 과정은?",
+    "answer": "마케팅",
+    "week": 12
+  },
+  {
+    "id": "short50-35",
+    "number": 35,
+    "question": "시장을 나누고 표적시장을 선정한 후 소비자 인식 속 위치를 설정하는 전략은?",
+    "answer": "STP 전략",
+    "week": 12
+  },
+  {
+    "id": "short50-36",
+    "number": 36,
+    "question": "전체 시장을 유사한 특성을 지닌 동질적 고객 집단으로 구분하는 과정은?",
+    "answer": "시장세분화(Segmentation)",
+    "week": 12
+  },
+  {
+    "id": "short50-37",
+    "number": 37,
+    "question": "세분화된 시장 중 자사가 집중적으로 공략할 시장을 결정하는 과정은?",
+    "answer": "표적시장 선정(Targeting)",
+    "week": 12
+  },
+  {
+    "id": "short50-38",
+    "number": 38,
+    "question": "경쟁 제품과 비교하여 소비자의 마음속에 원하는 위치를 구축하는 과정은?",
+    "answer": "포지셔닝(Positioning)",
+    "week": 12
+  },
+  {
+    "id": "short50-39",
+    "number": 39,
+    "question": "강점, 약점, 기회, 위협을 통해 내외부 환경을 분석하는 방법은?",
+    "answer": "SWOT 분석",
+    "week": 12
+  },
+  {
+    "id": "short50-40",
+    "number": 40,
+    "question": "기업의 강점을 이용하여 외부 시장의 기회를 활용하는 전략은?",
+    "answer": "SO 전략",
+    "week": 12
+  },
+  {
+    "id": "short50-41",
+    "number": 41,
+    "question": "한정된 자원을 특정 세분시장에 집중하는 표적시장 전략은?",
+    "answer": "집중화 전략",
+    "week": 12
+  },
+  {
+    "id": "short50-42",
+    "number": 42,
+    "question": "제품, 가격, 유통, 촉진으로 구성되는 마케팅 실행 수단은?",
+    "answer": "4P(마케팅 믹스)",
+    "week": 12
+  },
+  {
+    "id": "short50-43",
+    "number": 43,
+    "question": "신제품 출시 초기에 높은 가격을 책정하고 점차 가격을 낮추는 전략은?",
+    "answer": "스키밍 가격 전략",
+    "week": 12
+  },
+  {
+    "id": "short50-44",
+    "number": 44,
+    "question": "초기에 낮은 가격으로 시장에 진입하여 시장점유율을 확보하는 전략은?",
+    "answer": "침투 가격 전략",
+    "week": 12
+  },
+  {
+    "id": "short50-45",
+    "number": 45,
+    "question": "소비자가 자발적으로 정보를 공유하여 제품 홍보가 확산되도록 하는 기법은?",
+    "answer": "바이럴 마케팅",
+    "week": 12
+  },
+  {
+    "id": "short50-46",
+    "number": 46,
+    "question": "자신과 상대방의 관심을 모두 충족하려 하며 독단과 협동이 모두 높은 갈등 해결 방식은?",
+    "answer": "협력 스타일",
+    "week": 13
+  },
+  {
+    "id": "short50-47",
+    "number": 47,
+    "question": "임금, 소정근로시간 등 근로조건을 명시하는 계약 문서는?",
+    "answer": "근로계약서",
+    "week": 13
+  },
+  {
+    "id": "short50-48",
+    "number": 48,
+    "question": "개인 자금과 전문 지식 및 경험을 활용하여 신생기업에 투자하는 개인 투자자는?",
+    "answer": "비즈니스 엔젤",
+    "week": 14
+  },
+  {
+    "id": "short50-49",
+    "number": 49,
+    "question": "성장 가능성이 높은 벤처기업에 전문적으로 투자하는 자본 또는 투자기관은?",
+    "answer": "벤처캐피탈(VC)",
+    "week": 14
+  },
+  {
+    "id": "short50-50",
+    "number": 50,
+    "question": "온라인 플랫폼을 통해 다수의 사람으로부터 소액의 자금을 모으는 방식은?",
+    "answer": "크라우드펀딩",
+    "week": 14
+  }
+]
